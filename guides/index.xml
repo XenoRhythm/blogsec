@@ -1,1 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Guides on KRKN Works</title><link>https://krkn.works/guides/</link><description>Recent content in Guides on KRKN Works</description><generator>Hugo</generator><language>en-us</language><atom:link href="https://krkn.works/guides/index.xml" rel="self" type="application/rss+xml"/></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Guides on KRKN Works</title>
+    <link>http://localhost:1313/guides/</link>
+    <description>Recent content in Guides on KRKN Works</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 06 Dec 2026 02:03:27 +0900</lastBuildDate>
+    <atom:link href="http://localhost:1313/guides/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Running a Local LLM</title>
+      <link>http://localhost:1313/guides/running-local-llm/</link>
+      <pubDate>Sun, 06 Dec 2026 02:03:27 +0900</pubDate>
+      <guid>http://localhost:1313/guides/running-local-llm/</guid>
+      <description>A practical guide for configuring and running local LLM stack on AMD Strix Halo</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620">
+<pattern id="hatch-gufo" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#1b9e77" stroke-width="2.6" opacity="0.55"/></pattern>
+<pattern id="hatch-halogen" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#d95f02" stroke-width="2.6" opacity="0.55"/></pattern>
+<pattern id="hatch-llama" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#5e60ce" stroke-width="2.6" opacity="0.55"/></pattern>
+<pattern id="hatch-neutral" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#777777" stroke-width="2.6" opacity="0.55"/></pattern>
+<text x="80.0" y="32.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" fill="#222" font-weight="bold" opacity="1.0">Prefill speed: fresh versus deep prompt</text>
+<text x="80.0" y="54.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#666" font-weight="normal" opacity="1.0">pp tok/s (higher is better)  ·  certified via run.py: greedy, prompt cache off, 3 warmups dropped, 3 reps</text>
+<line x1="80.0" y1="502.0" x2="1120.0" y2="502.0" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="506.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">0</text>
+<line x1="80.0" y1="418.4" x2="1120.0" y2="418.4" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="422.4" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">800</text>
+<line x1="80.0" y1="334.8" x2="1120.0" y2="334.8" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="338.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">1600</text>
+<line x1="80.0" y1="251.2" x2="1120.0" y2="251.2" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="255.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">2400</text>
+<line x1="80.0" y1="167.6" x2="1120.0" y2="167.6" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="171.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">3200</text>
+<line x1="80.0" y1="84.0" x2="1120.0" y2="84.0" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="88.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">4000</text>
+<text x="70.0" y="72.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">pp tok/s</text>
+<line x1="80.0" y1="502.0" x2="1120.0" y2="502.0" stroke="#444" stroke-width="1.4" opacity="1.0"/>
+<line x1="80.0" y1="84.0" x2="80.0" y2="502.0" stroke="#444" stroke-width="1.4" opacity="1.0"/>
+<text x="340.0" y="538.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" text-anchor="middle" fill="#222" font-weight="bold" opacity="1.0">Qwen4-35B-A3B (UD-Q4_K_XL)</text>
+<rect x="87.8" y="152.3" width="19.5" height="349.7" fill="#d95f02" stroke="#d95f02" stroke-width="1.1" opacity="1.0"/>
+<text x="101.0" y="146.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 101.0 146.3)">3346</text>
+<rect x="114.1" y="165.2" width="19.5" height="336.8" fill="url(#hatch-halogen)" stroke="#d95f02" stroke-width="1.1" opacity="1.0"/>
+<text x="127.4" y="159.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 127.4 159.2)">3223</text>
+<text x="112.5" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">halogen</text>
+<text x="112.5" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">mtp</text>
+<rect x="152.8" y="177.0" width="19.5" height="325.0" fill="#1b9e77" stroke="#1b9e77" stroke-width="1.1" opacity="1.0"/>
+<text x="166.1" y="171.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 166.1 171.0)">3110</text>
+<rect x="179.1" y="181.8" width="19.5" height="320.2" fill="url(#hatch-gufo)" stroke="#1b9e77" stroke-width="1.1" opacity="1.0"/>
+<text x="192.4" y="175.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 192.4 175.8)">3064</text>
+<text x="177.5" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">gufo</text>
+<text x="177.5" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">dflash2</text>
+<rect x="217.8" y="191.1" width="19.5" height="310.9" fill="#1b9e77" stroke="#1b9e77" stroke-width="1.1" opacity="1.0"/>
+<text x="231.1" y="185.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 231.1 185.1)">2975</text>
+<rect x="244.1" y="184.9" width="19.5" height="317.1" fill="url(#hatch-gufo)" stroke="#1b9e77" stroke-width="1.1" opacity="1.0"/>
+<text x="257.4" y="178.9" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 257.4 178.9)">3035</text>
+<text x="242.5" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">gufo</text>
+<text x="242.5" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">mtp</text>
+<rect x="282.8" y="164.4" width="19.5" height="337.6" fill="#d95f02" stroke="#d95f02" stroke-width="1.1" opacity="1.0"/>
+<text x="296.1" y="158.4" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 296.1 158.4)">3231</text>
+<rect x="309.1" y="161.3" width="19.5" height="340.7" fill="url(#hatch-halogen)" stroke="#d95f02" stroke-width="1.1" opacity="1.0"/>
+<text x="322.4" y="155.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 322.4 155.3)">3260</text>
+<text x="307.5" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">halogen</text>
+<text x="307.5" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">serial</text>
+<rect x="347.8" y="395.6" width="19.5" height="106.4" fill="#5e60ce" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="361.1" y="389.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 361.1 389.6)">1019</text>
+<rect x="374.1" y="404.6" width="19.5" height="97.4" fill="url(#hatch-llama)" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="387.4" y="398.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 387.4 398.6)">932</text>
+<text x="372.5" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">llama</text>
+<text x="372.5" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">mtp</text>
+<rect x="412.8" y="172.2" width="19.5" height="329.8" fill="#1b9e77" stroke="#1b9e77" stroke-width="1.1" opacity="1.0"/>
+<text x="426.1" y="166.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 426.1 166.2)">3156</text>
+<rect x="439.1" y="169.7" width="19.5" height="332.3" fill="url(#hatch-gufo)" stroke="#1b9e77" stroke-width="1.1" opacity="1.0"/>
+<text x="452.4" y="163.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 452.4 163.7)">3180</text>
+<text x="437.5" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">gufo</text>
+<text x="437.5" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">none</text>
+<rect x="477.8" y="392.1" width="19.5" height="109.9" fill="#5e60ce" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="491.1" y="386.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 491.1 386.1)">1051</text>
+<rect x="504.1" y="400.1" width="19.5" height="101.9" fill="url(#hatch-llama)" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="517.4" y="394.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 517.4 394.1)">975</text>
+<text x="502.5" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">llama</text>
+<text x="502.5" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">dflash2</text>
+<rect x="542.8" y="389.4" width="19.5" height="112.6" fill="#5e60ce" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="556.0" y="383.4" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 556.0 383.4)">1078</text>
+<rect x="569.1" y="401.0" width="19.5" height="101.0" fill="url(#hatch-llama)" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="582.4" y="395.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 582.4 395.0)">967</text>
+<text x="567.5" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">llama</text>
+<text x="567.5" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">none</text>
+<text x="860.0" y="538.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" text-anchor="middle" fill="#222" font-weight="bold" opacity="1.0">Qwen3.8-27B (UD-Q4_K_XL)</text>
+<rect x="608.9" y="448.0" width="22.3" height="54.0" fill="#1b9e77" stroke="#1b9e77" stroke-width="1.1" opacity="1.0"/>
+<text x="623.6" y="442.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 623.6 442.0)">517</text>
+<rect x="639.0" y="448.2" width="22.3" height="53.8" fill="url(#hatch-gufo)" stroke="#1b9e77" stroke-width="1.1" opacity="1.0"/>
+<text x="653.6" y="442.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 653.6 442.2)">515</text>
+<text x="637.1" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">gufo</text>
+<text x="637.1" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">dflash2</text>
+<rect x="683.2" y="466.6" width="22.3" height="35.4" fill="#5e60ce" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="697.8" y="460.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 697.8 460.6)">339</text>
+<rect x="713.3" y="468.9" width="22.3" height="33.1" fill="url(#hatch-llama)" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="727.9" y="462.9" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 727.9 462.9)">317</text>
+<text x="711.4" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">llama</text>
+<text x="711.4" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">dflash2</text>
+<rect x="757.5" y="466.9" width="22.3" height="35.1" fill="#5e60ce" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="772.1" y="460.9" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 772.1 460.9)">336</text>
+<rect x="787.6" y="469.7" width="22.3" height="32.3" fill="url(#hatch-llama)" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="802.2" y="463.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 802.2 463.7)">309</text>
+<text x="785.7" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">llama</text>
+<text x="785.7" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">mtp</text>
+<rect x="831.8" y="442.4" width="22.3" height="59.6" fill="#d95f02" stroke="#d95f02" stroke-width="1.1" opacity="1.0"/>
+<text x="846.4" y="436.4" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 846.4 436.4)">570*</text>
+<rect x="861.9" y="445.2" width="22.3" height="56.8" fill="url(#hatch-halogen)" stroke="#d95f02" stroke-width="1.1" opacity="1.0"/>
+<text x="876.5" y="439.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 876.5 439.2)">544</text>
+<text x="860.0" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">halogen</text>
+<text x="860.0" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">mtp</text>
+<rect x="906.1" y="442.0" width="22.3" height="60.0" fill="#d95f02" stroke="#d95f02" stroke-width="1.1" opacity="1.0"/>
+<text x="920.7" y="436.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 920.7 436.0)">574*</text>
+<rect x="936.1" y="445.0" width="22.3" height="57.0" fill="url(#hatch-halogen)" stroke="#d95f02" stroke-width="1.1" opacity="1.0"/>
+<text x="950.8" y="439.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 950.8 439.0)">545</text>
+<text x="934.3" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">halogen</text>
+<text x="934.3" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">serial</text>
+<rect x="980.3" y="444.6" width="22.3" height="57.4" fill="#1b9e77" stroke="#1b9e77" stroke-width="1.1" opacity="1.0"/>
+<text x="995.0" y="438.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 995.0 438.6)">549</text>
+<rect x="1010.4" y="446.0" width="22.3" height="56.0" fill="url(#hatch-gufo)" stroke="#1b9e77" stroke-width="1.1" opacity="1.0"/>
+<text x="1025.1" y="440.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 1025.1 440.0)">536</text>
+<text x="1008.6" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">gufo</text>
+<text x="1008.6" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">none</text>
+<rect x="1054.6" y="466.3" width="22.3" height="35.7" fill="#5e60ce" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="1069.3" y="460.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 1069.3 460.3)">342</text>
+<rect x="1084.7" y="469.0" width="22.3" height="33.0" fill="url(#hatch-llama)" stroke="#5e60ce" stroke-width="1.1" opacity="1.0"/>
+<text x="1099.4" y="463.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 1099.4 463.0)">316</text>
+<text x="1082.9" y="558.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" opacity="1.0">llama</text>
+<text x="1082.9" y="573.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">none</text>
+<line x1="600.0" y1="66.0" x2="600.0" y2="586.0" stroke="#8f8f8f" stroke-width="1.3" opacity="1.0" stroke-dasharray="2,5"/>
+<text x="1142.0" y="86.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#222" font-weight="bold" opacity="1.0">legend</text>
+<rect x="1142.0" y="106.0" width="16.0" height="13.0" fill="#1b9e77" stroke="#1b9e77" stroke-width="1" opacity="1.0"/>
+<text x="1166.0" y="117.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#222" font-weight="normal" opacity="1.0">gufo</text>
+<rect x="1142.0" y="126.0" width="16.0" height="13.0" fill="#d95f02" stroke="#d95f02" stroke-width="1" opacity="1.0"/>
+<text x="1166.0" y="137.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#222" font-weight="normal" opacity="1.0">halogen</text>
+<rect x="1142.0" y="146.0" width="16.0" height="13.0" fill="#5e60ce" stroke="#5e60ce" stroke-width="1" opacity="1.0"/>
+<text x="1166.0" y="157.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#222" font-weight="normal" opacity="1.0">llama</text>
+<rect x="1142.0" y="170.0" width="16.0" height="13.0" fill="#555555" stroke="#555555" stroke-width="1" opacity="1.0"/>
+<text x="1166.0" y="181.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#222" font-weight="normal" opacity="1.0">fresh (2k) prompt</text>
+<rect x="1142.0" y="190.0" width="16.0" height="13.0" fill="url(#hatch-neutral)" stroke="#777" stroke-width="1" opacity="1.0"/>
+<text x="1166.0" y="201.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#222" font-weight="normal" opacity="1.0">26k-token prompt</text>
+<text x="1142.0" y="224.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="start" fill="#666" font-weight="normal" opacity="1.0">* halogen's 27B answers in 48 tokens, so</text>
+<text x="1142.0" y="237.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="start" fill="#666" font-weight="normal" opacity="1.0">that bar is a 48-token window; every other</text>
+<text x="1142.0" y="250.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="start" fill="#666" font-weight="normal" opacity="1.0">bar is a 128-token window. Values are</text>
+<text x="1142.0" y="263.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="start" fill="#666" font-weight="normal" opacity="1.0">medians over 3 reps (6 where a cell was</text>
+<text x="1142.0" y="276.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="start" fill="#666" font-weight="normal" opacity="1.0">repeated).</text>
+</svg>

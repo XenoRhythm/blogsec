@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<text x="80.0" y="34.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" fill="#222" font-weight="bold" opacity="1.0">Prefill speed by quant rung (no speculation)</text>
+<text x="80.0" y="55.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#666" font-weight="normal" opacity="1.0">Qwen3.8-27B · gufo 0.42.0 · same engine-native prompt per depth · higher is better</text>
+<line x1="80.0" y1="440.0" x2="1040.0" y2="440.0" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="444.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">0</text>
+<line x1="80.0" y1="370.4" x2="1040.0" y2="370.4" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="374.4" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">160</text>
+<line x1="80.0" y1="300.8" x2="1040.0" y2="300.8" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="304.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">320</text>
+<line x1="80.0" y1="231.2" x2="1040.0" y2="231.2" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="235.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">480</text>
+<line x1="80.0" y1="161.6" x2="1040.0" y2="161.6" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="165.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">640</text>
+<line x1="80.0" y1="92.0" x2="1040.0" y2="92.0" stroke="#e6e6e6" stroke-width="1" opacity="1.0"/>
+<text x="70.0" y="96.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">800</text>
+<text x="70.0" y="80.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end" fill="#666" font-weight="normal" opacity="1.0">pp tok/s</text>
+<line x1="80.0" y1="440.0" x2="1040.0" y2="440.0" stroke="#444" stroke-width="1.4" opacity="1.0"/>
+<line x1="80.0" y1="92.0" x2="80.0" y2="440.0" stroke="#444" stroke-width="1.4" opacity="1.0"/>
+<rect x="131.2" y="179.4" width="34.0" height="260.6" fill="#1b9e77" stroke="#1b9e77" stroke-width="1" opacity="1.0"/>
+<text x="151.7" y="173.4" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 151.7 173.4)">599</text>
+<rect x="176.1" y="240.0" width="34.0" height="200.0" fill="#1b9e77" stroke="#1b9e77" stroke-width="1" opacity="1.0"/>
+<text x="196.6" y="234.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 196.6 234.0)">460</text>
+<rect x="221.0" y="322.0" width="34.0" height="118.0" fill="#1b9e77" stroke="#1b9e77" stroke-width="1" opacity="1.0"/>
+<text x="241.5" y="316.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 241.5 316.0)">271</text>
+<text x="240.0" y="470.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#1b9e77" font-weight="bold" opacity="1.0">Q4</text>
+<text x="240.0" y="488.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">16.4 GiB</text>
+<rect x="451.2" y="191.2" width="34.0" height="248.8" fill="#d95f02" stroke="#d95f02" stroke-width="1" opacity="1.0"/>
+<text x="471.7" y="185.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 471.7 185.2)">572</text>
+<rect x="496.1" y="244.2" width="34.0" height="195.8" fill="#d95f02" stroke="#d95f02" stroke-width="1" opacity="1.0"/>
+<text x="516.6" y="238.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 516.6 238.2)">450</text>
+<rect x="541.0" y="323.8" width="34.0" height="116.2" fill="#d95f02" stroke="#d95f02" stroke-width="1" opacity="1.0"/>
+<text x="561.5" y="317.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 561.5 317.8)">267</text>
+<text x="560.0" y="470.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#d95f02" font-weight="bold" opacity="1.0">Q6</text>
+<text x="560.0" y="488.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">23.6 GiB</text>
+<rect x="771.2" y="263.4" width="34.0" height="176.6" fill="#5e60ce" stroke="#5e60ce" stroke-width="1" opacity="1.0"/>
+<text x="791.7" y="257.4" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 791.7 257.4)">406</text>
+<rect x="816.1" y="294.7" width="34.0" height="145.3" fill="#5e60ce" stroke="#5e60ce" stroke-width="1" opacity="1.0"/>
+<text x="836.6" y="288.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 836.6 288.7)">334</text>
+<rect x="861.0" y="345.7" width="34.0" height="94.3" fill="#5e60ce" stroke="#5e60ce" stroke-width="1" opacity="1.0"/>
+<text x="881.5" y="339.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#333" font-weight="normal" opacity="1.0" transform="rotate(-90 881.5 339.7)">217</text>
+<text x="880.0" y="470.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#5e60ce" font-weight="bold" opacity="1.0">Q8</text>
+<text x="880.0" y="488.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#666" font-weight="normal" opacity="1.0">29.3 GiB</text>
+<text x="768.0" y="66.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#555" font-weight="normal" opacity="1.0">within each rung:</text>
+<rect x="882.0" y="56.0" width="12.0" height="10.0" fill="#999" stroke="#666" stroke-width="1" opacity="1.0"/>
+<text x="898.0" y="65.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#444" font-weight="normal" opacity="1.0">2k</text>
+<rect x="930.0" y="56.0" width="12.0" height="10.0" fill="#999" stroke="#666" stroke-width="1" opacity="1.0"/>
+<text x="946.0" y="65.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#444" font-weight="normal" opacity="1.0">32k</text>
+<rect x="978.0" y="56.0" width="12.0" height="10.0" fill="#999" stroke="#666" stroke-width="1" opacity="1.0"/>
+<text x="994.0" y="65.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" fill="#444" font-weight="normal" opacity="1.0">131k</text>
+<text x="80.0" y="544.0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#777" font-weight="normal" opacity="1.0">Native gufo bench: 3 reps at 2k, 1 rep at depth. Speculative rows are not used for prefill claims; pp is drafter-independent.</text>
+</svg>
